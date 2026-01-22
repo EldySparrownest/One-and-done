@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "One & Done - neopakovat YouTube Shorts",
+    "description": "Name shown in the Add-ons Manager"
+  },
+  "extensionDescription": {
+    "message": "Brání videům YouTube shorts v automatickém přehrávání ve smyčce. Místo toho se video na konci pozastaví.",
+    "description": "Description shown in the Add-ons Manager"
+  }
+}

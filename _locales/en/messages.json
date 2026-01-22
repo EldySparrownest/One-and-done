@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "One & Done - no looping of YouTube Shorts",
+    "description": "Name shown in the Add-ons Manager"
+  },
+  "extensionDescription": {
+    "message": "Prevents YouTube Shorts from automatically looping. Instead, the short will automatically get paused when it finishes playing.",
+    "description": "Description shown in the Add-ons Manager"
+  }
+}
