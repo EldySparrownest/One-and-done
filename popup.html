@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        width: 220px;
+        padding: 16px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+      label { font-size: 14px; }
+      input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <label for="toggle" data-i18n="popupToggleDescription"></label>
+    <input type="checkbox" id="toggle" />
+    <p id="refresh-note" style="display:none; font-size:14px; color:#888; margin-top:10px; margin-bottom:0px;"
+    data-i18n="infoRefreshToApplyChanges"></p>
+    <script src="popup.js"></script>
+  </body>
+</html>

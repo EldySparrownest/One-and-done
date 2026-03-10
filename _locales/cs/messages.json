@@ -6,5 +6,13 @@
   "extensionDescription": {
     "message": "Brání videům YouTube shorts v automatickém přehrávání ve smyčce. Místo toho se video na konci pozastaví.",
     "description": "Description shown in the Add-ons Manager"
+  },
+  "popupToggleDescription": {
+    "message": "Blokovat smyčky shortů",
+    "description": "Label of toggle in pop-up"
+  },
+  "infoRefreshToApplyChanges": {
+    "message": "Změny se projeví po obnovení stránky.",
+    "description": "Info displayed after toggle change"
   }
 }
